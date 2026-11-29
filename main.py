@@ -24,7 +24,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SOURCE = os.path.join(HERE, "assets", "entry.png")
-EXPECTED_SHA256 = "e66facd8ec1a0bd4de3c1b78dc5da2df4f88b29e5c0d535f6424c5acfad77bd0"
+EXPECTED_SHA256 = "bf6813ea264d056330c3e07b31f34d0cedc6318859a467bf7571c382f720f197"
 MAX_BYTES = 1048576
 
 
